@@ -1,7 +1,7 @@
-STATE,CITY,STATION,PM2.5,PM10,NO2,NH3,SO2,CO,OZONE
-DELHI,Delhi,"Anand Vihar, Dehli- DPCC",,,,,,,
-UTTAR PRADESH,Gorakhpur,Madan Mohan Malviya University,,,,,,,
-UTTAR PRADESH,Lucknow,"Gomati Nagar, Lucknow-UPPCB",,,,,,,
-Jammu and Kashmir,Srinagar,"Rajbagh, Srinagar-JKSPCB",,,,,,,
-Maharashtra,Mumbai,"Bandra Kurla Complex, Mumbai-IITM",,,,,,,
-Gujarat ,Ahamdabad,"Candkheda, Ahamedabad-IITM",,,,,,,
+STATE,CITY,STATION,AVG_PM2.5,AVG_PM10,AVG_NO2,AVG_NH3,AVG_SO2,AVG_CO
+DELHI,Delhi,"Anand Vihar, Dehli- DPCC",,,,,,
+UTTAR PRADESH,Gorakhpur,Madan Mohan Malviya University,,,,,,
+UTTAR PRADESH,Lucknow,"Gomati Nagar, Lucknow-UPPCB",,,,,,
+Jammu and Kashmir,Srinagar,"Rajbagh, Srinagar-JKSPCB",,,,,,
+Maharashtra,Mumbai,"Bandra Kurla Complex, Mumbai-IITM",,,,,,
+Gujarat ,Ahamdabad,"Candkheda, Ahamedabad-IITM",,,,,,
